@@ -1,7 +1,7 @@
 # About - ukSRC IAM
 The ukSRC IAM (Identity and Access Manager) provides an Authentication and Authorization Infrastructure (AAI) solution to the [UK SKA Regional Centre (ukSRC)](https://www.uksrc.org/).
 
-Please note that this is an **upcoming service** and is not yet available. The policies for the service can be found in the [Policies](../policies/index.md) section:
+The policies for the service can be found in the [Policies](../policies/index.md) section:
 
 - [ukSRC IAM Acceptable Use Policy and Conditions of Use](../policies/uksrc-aup.md)
 - [ukSRC IAM Privacy Notice](../policies/uksrc-privacy.md)

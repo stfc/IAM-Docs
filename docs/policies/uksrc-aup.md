@@ -1,14 +1,10 @@
 # ukSRC IAM Acceptable Use Policy and Conditions of Use
 
-The ukSRC IAM uses the IRIS Acceptable Use Policy and Conditions of Use. The policy is reproduced below and is also available at [IRIS Acceptable Use Policy and Conditions of Use](./iris-aup.md).
+This policy, the ukSRC IAM Acceptable Use Policy and Conditions of Use, is effective from *16th Dec, 2026*.
 
-## IRIS Acceptable Use Policy and Conditions of Use
+This Acceptable Use Policy and Conditions of Use (“AUP”) defines the rules and conditions that govern your access to and use (including transmission, processing, and storage of data) of the resources and services (jointly “Services”) as granted by the Delivery Board of the The UK SKA Regional Centre ("ukSRC") for the purpose of conducting research furthering the science goals and missions supported by ukSRC and its partner organisations. More information about ukSRC, its structure and partners can be found at [https://www.uksrc.org/](https://www.uksrc.org/).
 
-This policy, the IRIS Acceptable Use Policy and Conditions of Use, is effective from *16th Dec, 2026*.
-
-This Acceptable Use Policy and Conditions of Use (“AUP”) defines the rules and conditions that govern your access to and use (including transmission, processing, and storage of data) of the resources and services (jointly “Services”) as granted by the Delivery Board of the e-Infrastructure for Research and Innovation for STFC (“IRIS”) for the purpose of conducting research furthering the science goals and missions supported by STFC and its partner organisations. More information about IRIS, its structure and partners can be found at [https://www.iris.ac.uk/](https://www.iris.ac.uk/).
-
-Your access to IRIS is enabled through your affiliation with an IRIS partner organisation.
+Your access to ukSRC is enabled through your affiliation with an ukSRC partner organisation.
 
 1. You shall only use the Services in a manner consistent with the purposes and limitations described above; you shall show consideration towards other users including by not causing harm to the Services; you have an obligation to collaborate in the resolution of issues arising from your use of the Services.
 
@@ -31,11 +27,11 @@ Your access to IRIS is enabled through your affiliation with an IRIS partner org
 10. If you violate these rules, you may be liable for the consequences, which may include your account being suspended and a report being made to your home organisation or to law enforcement.
 
 
-The administrative contact for this AUP is: [support@iris.ac.uk](mailto:support@iris.ac.uk).
+The administrative contact for this AUP is: [iris-iam-support@gridpp.rl.ac.uk](mailto:iris-iam-support@gridpp.rl.ac.uk).
 
-The security contact for this AUP is: [security@iris.ac.uk](mailto:security@iris.ac.uk).
+The security contact for this AUP is: [iris-iam-support@gridpp.rl.ac.uk](mailto:iris-iam-support@gridpp.rl.ac.uk).
 
-The privacy statements (e.g. Privacy Notices) are located at: [https://www.iris.ac.uk/security](https://www.iris.ac.uk/security/)
+The privacy statements (e.g. Privacy Notices) are located at: [ukSRC IAM Privacy Notice](./uksrc-privacy.md)
 
 Applicable service level agreements are located at: TBA
 
